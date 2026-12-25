@@ -1,6 +1,6 @@
 # cycleOS
 
-> Software tools, AI agents and robot simulation for machine builders, by cycleWASH GmbH, Cologne, Germany.
+> Software tools, AI agents and robot simulation for machine builders, by cycleWASH, Inc., New York, and cycleWASH GmbH, Cologne.
 
 ## Tools
 - [cycleCAD](https://cycleos.ai/cyclecad.html): 3D machine design in the browser, with AI help. Try in the browser.
