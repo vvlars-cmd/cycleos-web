@@ -1,0 +1,25 @@
+# cycleOS
+
+> Software tools, AI agents and robot simulation for machine builders, by cycleWASH GmbH, Cologne, Germany.
+
+## Tools
+- [cycleCAD](https://cycleos.ai/cyclecad.html): 3D machine design in the browser, with AI help. Try in the browser.
+- [ExplodeView](https://cycleos.ai/explodeview.html): An interactive exploded view from your CAD file. Buy online.
+- [cycleCNC](https://cycleos.ai/cyclecnc.html): Tool paths for milling machines, from the 3D model. Try in the browser.
+- [cyclePanel](https://cycleos.ai/cyclepanel.html): Wiring, programs and machine on one computer. Early access.
+- [cyclePlan](https://cycleos.ai/cycleplan.html): Electrical plans from a text description. Early access.
+- [cycleLogic](https://cycleos.ai/cyclelogic.html): Control programs for motor drives. Early access.
+- [cycleDrive](https://cycleos.ai/cycledrive.html): Back up, compare and set up motor drives. Early access.
+- [cycleScreen](https://cycleos.ai/cyclescreen.html): Checks for industrial operator panels. Early access.
+- [cycleHMI](https://cycleos.ai/cyclehmi.html): Modern operator screens on low-cost hardware. Early access.
+- [cycleGate](https://cycleos.ai/cyclegate.html): Remote access over the mobile network. Early access.
+- [cycleNode](https://cycleos.ai/cyclenode.html): A small connection board for one machine. Early access.
+- [cycleBrain](https://cycleos.ai/cyclebrain.html): AI that knows your files and runs in your house. Early access.
+- [cycleERP](https://cycleos.ai/cycleerp.html): Orders, parts and production in one place. Early access.
+- [Platform](https://cycleos.ai/platform.html)
+- [Tools](https://cycleos.ai/tools.html)
+- [AI agents](https://cycleos.ai/agents.html)
+- [Dark factory](https://cycleos.ai/dark-factory.html)
+- [Services](https://cycleos.ai/services.html)
+- [About](https://cycleos.ai/about.html)
+- [Contact](https://cycleos.ai/contact.html)
